@@ -3,10 +3,12 @@
     "name": "ticket-display",
     "slug": "ticket-display",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
+    "platforms": ["android", "ios", "web"],
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "assetBundlePatterns": ["**/*"],
+    "newArchEnabled": false,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -16,14 +18,16 @@
       "supportsTablet": true
     },
     "android": {
+      "supportsTablet": true,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
     }
   }
 }
